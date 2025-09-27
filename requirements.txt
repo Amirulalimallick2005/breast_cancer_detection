@@ -1,0 +1,29 @@
+# Core ML & preprocessing
+pandas
+numpy
+scikit-learn
+joblib
+xgboost
+catboost
+
+# Explainability
+lime
+shap
+
+# Web / UI
+streamlit
+
+# Blockchain & compilation
+web3
+py-solc-x
+python-dotenv
+
+# Crypto & storage
+cryptography
+ipfshttpclient
+
+# Utilities
+matplotlib
+seaborn
+tqdm
+opencv-python-headless
